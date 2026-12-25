@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PESCO: money for two</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#04463a">
+<link rel="canonical" href="https://pesco.whomayank.com/">
+<meta property="og:url" content="https://pesco.whomayank.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PESCO: money for two">
+<meta property="og:description" content="Share the rent. Keep the surprise party secret.">
+<meta property="og:image" content="https://pesco.whomayank.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="PESCO is the money app for couples who share a life, but not every purchase.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Plus+Jakarta+Sans:wght@500..800&display=swap">
+<style>
+/* Colours come from the PESCO icon: green, cream and a gold wallet. */
+:root{color-scheme:light;--green:#07705b;--deep:#04463a;--night:#03291f;--cream:#fff9e8;--gold:#ffc83a;--ink:#10231d;--pad:clamp(18px,4.4vw,72px)}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--deep);color:var(--cream);font:400 18px/1.55 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,p{margin:0}h1,.lg{font-family:"Plus Jakarta Sans",Inter,Arial,sans-serif;font-weight:750;letter-spacing:-.035em;line-height:1.06;text-wrap:balance}
+button,input,a{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}[hidden]{display:none!important}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 28px;border-radius:18px;background:var(--gold);color:var(--night);font-weight:650;font-size:18px;text-decoration:none;box-shadow:0 5px 0 #b9851a;transition:translate .1s,box-shadow .1s}.cta:hover{translate:0 2px;box-shadow:0 3px 0 #b9851a}.cta:active{translate:0 5px;box-shadow:0 0 0 #b9851a}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#hero{position:relative;padding:0;height:max(100svh,560px);overflow:hidden;color:var(--cream);background:#04463a radial-gradient(75% 80% at 68% 44%,#13a184,#07705b 50%,#033a30)}
+#gl{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}#gl:active{cursor:grabbing}#gl.hot{cursor:pointer}
+header{position:relative;z-index:3;display:flex;align-items:center;gap:clamp(16px,2.6vw,36px);padding:24px var(--pad);pointer-events:none}header>*{pointer-events:auto}
+.lg{display:flex;align-items:center;gap:11px;font-size:23px;margin-right:auto;text-decoration:none}.lg svg{width:40px;height:40px;border-radius:11px}
+#pitch{position:absolute;z-index:2;left:max(var(--pad),calc(50vw - 620px));top:50%;translate:0 -50%;width:min(39vw,540px);pointer-events:none}#pitch>*{pointer-events:auto}
+h1{font-size:clamp(38px,4.7vw,70px)}#pitch p{margin:22px 0 30px;font-size:clamp(18px,1.55vw,22px);line-height:1.45;max-width:26em}#pitch small{display:block;margin-top:18px;font-size:16px}
+form{display:flex;gap:10px}input{flex:1;min-height:58px;border-radius:18px;border:2px solid #fff9e8a6;background:#03291fd9;color:var(--cream);padding:0 18px;font-size:17px}input::placeholder{color:#cfe3d8}form .cta{flex:none;padding:0 22px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#still{position:absolute;right:2vw;top:50%;translate:0 -54%;width:54vw;max-height:70%;object-fit:contain}
+#toy{position:absolute;z-index:2;right:0;width:58vw;bottom:clamp(20px,3.4vh,40px);display:grid;justify-items:center;gap:16px;pointer-events:none}#toy>*{pointer-events:auto}
+#cap{font-weight:600;font-size:clamp(17px,1.4vw,20px);min-height:48px;padding:10px 20px;border-radius:15px;background:var(--night);text-align:center;transition:opacity .22s,transform .4s cubic-bezier(.2,.8,.2,1);text-wrap:balance}#cap.sw{opacity:0;transform:translateY(8px)}
+#ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}#ctl button{font-weight:600}
+#seg{position:relative;display:flex;height:54px;padding:5px;border-radius:17px;background:var(--night)}#seg button{position:relative;width:92px;border-radius:12px;transition:color .3s}#seg::before{content:"";position:absolute;inset:5px auto 5px 5px;width:92px;border-radius:12px;background:var(--gold);transition:translate .45s cubic-bezier(.3,1.35,.5,1),background .3s}#seg.pv::before{translate:92px 0;background:#e3ecec}#seg [aria-pressed=true]{color:var(--night)}
+#add{height:54px;padding:0 22px;border-radius:17px;background:var(--cream);color:var(--night);box-shadow:0 4px 0 #b9ae8d;transition:translate .1s,box-shadow .1s,opacity .3s}#add:hover{translate:0 2px;box-shadow:0 2px 0 #b9ae8d}#add:disabled,#add:active{translate:0 4px;box-shadow:none}#add:disabled{opacity:.62;cursor:default}
+#net{height:54px;padding:0 18px;border-radius:17px;background:var(--night);display:flex;align-items:center;gap:10px}#net::before{content:"";width:10px;height:10px;border-radius:50%;background:#7dffbe}#net[aria-pressed=true]::before{background:#ff7a5c}#net.go{background:var(--gold);color:var(--night)}
+@media(max-aspect-ratio:1/1){#hero{height:max(100svh,660px);background:#04463a radial-gradient(110% 46% at 50% 62%,#13a184,#07705b 55%,#033a30)}header{padding-block:16px}#pitch{top:84px;translate:none;left:var(--pad);right:var(--pad);width:auto;max-width:640px}h1{font-size:clamp(33px,9.2vw,62px)}#pitch p{margin:10px 0 16px;font-size:16.5px;line-height:1.4}#pitch small{display:none}#pitch small.on{display:inline-block;margin-top:10px;font-size:15px;background:var(--night);padding:6px 12px;border-radius:11px}#ctl{flex-wrap:nowrap}#seg button{width:74px}#seg::before{width:74px}#seg.pv::before{translate:74px 0}#ctl button{white-space:nowrap;font-size:16px}input{min-height:54px;padding:0 14px;font-size:16px}form{gap:8px}form .cta{padding:0 16px;font-size:16px}#still{width:92vw;right:4vw;top:63%;translate:0 -50%;max-height:38%}#toy{width:auto;left:12px;right:12px;gap:10px;bottom:16px}#ctl{gap:8px}#add,#net{padding:0 14px}#cap{min-height:42px;padding:8px 15px;font-size:16px}.cta{min-height:54px}}
+</style>
+<section id="hero">
+<canvas id="gl" aria-hidden="true"></canvas><img id="still" src="/machine.webp" alt="" loading="lazy" hidden>
+<header><div class="lg"><svg viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#079e80"/><stop offset="1" stop-color="#005c4b"/></linearGradient><linearGradient id="go" x2="1" y2="1"><stop stop-color="#ffdc5d"/><stop offset="1" stop-color="#ffb719"/></linearGradient><symbol id="ic" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="url(#bg)"/><path d="M218 484 511 236 806 484M286 480V777" fill="none" stroke="#fff9e8" stroke-width="78" stroke-linecap="round" stroke-linejoin="round"/><path d="M735 385V310" stroke="#fff9e8" stroke-width="62" stroke-linecap="round"/><rect x="360" y="542" width="340" height="212" rx="48" fill="#fff9e8" transform="rotate(-5 530 648)"/><rect x="354" y="605" width="376" height="186" rx="42" fill="url(#go)"/><path d="M686 672h44v61h-44" fill="#f5ae17"/></symbol></defs><use href="#ic"/></svg>PESCO</div></header>
+<div id="pitch"><h1>Share the rent. Keep the surprise party secret.</h1><p>PESCO is the money app for couples who share a life, but not every purchase.</p><form id="fm" novalidate><label class="sr" for="em">Email</label><input id="em" type="email" name="email" autocomplete="email" placeholder="Your email" required><button class="cta">Get early access</button></form><small id="msg" role="status">Coming soon to iPhone and Android.</small></div>
+<div id="toy"><p id="cap" role="status">Watch what your partner sees.</p><div id="ctl"><div id="seg" role="group" aria-label="Who can see it"><button id="sh" aria-pressed="false">Shared</button><button id="pv" aria-pressed="true">Private</button></div><button id="add">Add an expense</button><button id="net" aria-pressed="false">Go offline</button></div></div>
+</section>
+
+<script src="/three.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,{sin:S,cos:C,PI,max,min,exp,abs,hypot}=Math;
+const mix=(a,b,t)=>a+(b-a)*t,cl=(v,a=0,b=1)=>max(a,min(b,v)),ss=v=>{v=cl(v);return v*v*(3-2*v)},dampf=(a,b,k,dt)=>mix(a,b,1-exp(-k*dt)),inr=n=>'\u20b9'+n.toLocaleString('en-IN');
+/* ---------- renderer ---------- */
+let gl;try{gl=new THREE.WebGLRenderer({canvas:$('gl'),antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){}
+if(!gl){$('gl').hidden=true;$('still').hidden=false;$('ctl').hidden=true;$('cap').textContent='Shared expenses appear on both phones. Private ones stay on yours.'}
+else{
+gl.shadowMap.enabled=true;gl.shadowMap.type=THREE.PCFSoftShadowMap;gl.toneMapping=THREE.ACESFilmicToneMapping;gl.toneMappingExposure=1.02;
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(26,1,.5,120),V=(x,y,z)=>new THREE.Vector3(x,y,z);
+/* a small photo studio, only ever seen in reflections */
+{const st=new THREE.Scene(),bx=new THREE.BoxGeometry(1,1,1),pan=(x,y,z,w,h,d,i,c='#ffffff')=>{const m=new THREE.Mesh(bx,new THREE.MeshBasicMaterial({color:new THREE.Color(c).multiplyScalar(i)}));m.position.set(x,y,z);m.scale.set(w,h,d);st.add(m)};
+ const room=new THREE.Mesh(bx,new THREE.MeshBasicMaterial({color:'#5b7a70',side:THREE.BackSide}));room.scale.setScalar(24);st.add(room);
+ pan(0,10,-1,12,.1,8,10);pan(-10,4,2,.1,9,3,9,'#fff3da');pan(10,3,-3,.1,8,2.4,6);pan(3,3,11,8,1.3,.1,4);pan(-4,2,-11,10,3,.1,3,'#c8fff0');pan(0,-11,0,16,.1,16,.35,'#0c8a70');
+ const pg=new THREE.PMREMGenerator(gl);scene.environment=pg.fromScene(st,.025).texture}
+const key=new THREE.DirectionalLight('#fff4e0',2.3);key.position.set(-6,13,7);key.castShadow=true;key.shadow.mapSize.set(2048,2048);Object.assign(key.shadow.camera,{left:-7,right:7,top:8,bottom:-6,near:2,far:34});key.shadow.bias=-.0004;key.shadow.normalBias=.025;key.shadow.radius=5;scene.add(key,key.target);key.target.position.set(0,2,0);
+const mat=(c,m,r,x={})=>new THREE.MeshPhysicalMaterial({color:c,metalness:m,roughness:r,...x});
+const MT={cream:mat('#f3ead2',0,.42,{clearcoat:.55,clearcoatRoughness:.25}),green:mat('#0a4438',.72,.36),steel:mat('#c9cfcb',1,.27),steel2:mat('#8c9692',1,.34),dark:mat('#07211b',.4,.42),glass:mat('#050b0a',.1,.08,{clearcoat:1,clearcoatRoughness:.03}),gold:mat('#ffd27a',1,.24),silver:mat('#dfe8e8',1,.16),rub:mat('#101816',0,.75),cable:mat('#f0c04a',.1,.55)};
+const add=(g,m,p,x=0,y=0,z=0)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p&&p.add(o);return o};
+const rrect=(w,d,r)=>{const s=new THREE.Shape(),x=w/2,y=d/2;s.absarc(x-r,-y+r,r,-PI/2,0);s.absarc(x-r,y-r,r,0,PI/2);s.absarc(-x+r,y-r,r,PI/2,PI);s.absarc(-x+r,-y+r,r,PI,PI*1.5);return s};
+/* a plate lies flat with its underside at y = 0. holes are [x, z, r] */
+const slab=(w,d,h,r,b=.045,holes=[])=>{const s=rrect(w-b*2,d-b*2,r);for(const[x,z,q]of holes){const p=new THREE.Path();p.absarc(x,-z,q+b,0,PI*2,true);s.holes.push(p)}const g=new THREE.ExtrudeGeometry(s,{depth:h-b*2,bevelEnabled:true,bevelThickness:b,bevelSize:b,bevelSegments:4,curveSegments:28});g.rotateX(-PI/2);g.translate(0,b,0);return g};
+const cyl=(r,h,n=48,r2=r)=>new THREE.CylinderGeometry(r2,r,h,n),ringG=(r,t)=>{const g=new THREE.TorusGeometry(r,t,14,56);g.rotateX(PI/2);return g};
+/* ---------- the machine ---------- */
+const PW=6.6,PD=4.1,HT=[.36,.34,.86],LX=-1.62,RX=1.62,FZ=1.08,BZ=-.5,HR=.35;
+const P=[0,1,2].map(()=>{const g=new THREE.Group();scene.add(g);return g}),hot=[];
+const act=(o,a)=>{o.userData.act=a;hot.push(o);return o};
+/* 0 screen */
+act(add(slab(PW,PD,HT[0],.52,.055,[[LX,FZ,HR],[RX,FZ,HR]]),MT.cream,P[0]),'');
+const T0=HT[0],rim=(p,x,z,y,m=MT.steel,r=HR)=>add(ringG(r+.015,.032),m,p,x,y,z);rim(P[0],LX,FZ,T0);rim(P[0],RX,FZ,T0);
+const scr=[LX,RX].map((x,i)=>{add(slab(1.94,2.42,.1,.24,.03),MT.glass,P[0],x,T0-.035,-.68);const c=document.createElement('canvas');c.width=576;c.height=736;const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;const m=new THREE.Mesh(new THREE.PlaneGeometry(1.76,2.24),new THREE.MeshBasicMaterial({map:t,toneMapped:false,transparent:true}));m.rotation.x=-PI/2;m.position.set(x,T0+.0685,-.68);P[0].add(m);return{c,x:c.getContext('2d'),t,m}});
+const keyM=act(add(slab(.86,.86,.2,.3,.06),mat('#ffb21a',.05,.35,{clearcoat:.8,clearcoatRoughness:.15}),P[0],0,T0-.02,.62),'add');{const c=mat('#5a3a00',0,.5);add(new THREE.BoxGeometry(.34,.012,.075),c,keyM,0,.2,0);add(new THREE.BoxGeometry(.075,.012,.34),c,keyM,0,.2,0)}
+add(slab(.44,1.16,.05,.2,.02),MT.dark,P[0],0,T0-.03,-.62);const thumb=act(add(slab(.36,.5,.15,.16,.04),MT.gold.clone(),P[0],0,T0+.01,-.34),'scope');act(P[0].children[P[0].children.length-2],'scope');
+/* 1 the gate: one camera-style shutter on your partner's side */
+add(slab(PW,PD,HT[1],.52,.05,[[LX,FZ,HR],[RX,FZ,HR]]),MT.green,P[1]);rim(P[1],LX,FZ,HT[1],MT.gold);
+function iris(x){const g=new THREE.Group();g.position.set(x,HT[1]*.62,FZ);P[1].add(g);const n=9,s=new THREE.Shape();s.moveTo(-.4,0);s.lineTo(.4,0);s.lineTo(.36,.4);s.lineTo(-.36,.4);const G=new THREE.ExtrudeGeometry(s,{depth:.008,bevelEnabled:false});G.rotateX(-PI/2);const bl=[];for(let i=0;i<n;i++){const h=new THREE.Group();h.rotation.y=i/n*PI*2;h.position.y=i*.0085-.04;g.add(h);const m=add(G,mat(i%2?'#e9b95a':'#c98f36',1,.32),h);bl.push([h,m,i/n*PI*2])}const rg=add(ringG(HR+.05,.042),new THREE.MeshPhysicalMaterial({color:'#0b3028',metalness:.2,roughness:.3,emissive:'#7dffbe',emissiveIntensity:0}),P[1],x,HT[1],FZ);return{v:.02,to:.02,rg,set(v){for(const[h,m,a]of bl){m.position.z=-v*.42;h.rotation.y=a+(1-v)*.55}}}}
+const gate=iris(RX);
+add(slab(1.9,2.7,.04,.24,.015),MT.dark,P[1],0,HT[1]-.022,-.3);for(let i=0;i<9;i++)add(slab(1.5,.08,.04,.035,.01),MT.gold,P[1],0,HT[1]+.004,-1.34+i*.26);
+/* 2 the record of every expense */
+add(slab(PW,PD,HT[2],.52,.07),MT.cream,P[2]);add(slab(PW-.5,PD-1.5,.05,.3,.02),MT.dark,P[2],0,HT[2]-.028,-.5);
+const NX=10,NZ=4,slot=i=>[-2.61+(i%NX)*.58,-1.36+(i/NX|0)*.58];
+{const s=new THREE.InstancedMesh(ringG(.235,.016),MT.steel2,NX*NZ),m=new THREE.Matrix4();for(let i=0;i<NX*NZ;i++){const[x,z]=slot(i);m.setPosition(x,HT[2]+.024,z);s.setMatrixAt(i,m)}P[2].add(s)}
+const lift=add(cyl(.33,.05),MT.steel2,P[2],RX,HT[2]+.005,FZ);rim(P[2],RX,FZ,HT[2]+.01);rim(P[2],LX,FZ,HT[2]+.002,MT.gold,.33);
+for(const[x,z]of[[-2.6,-1.4],[2.6,-1.4],[-2.6,1.4],[2.6,1.4]])add(cyl(.27,.16,32,.3),MT.rub,P[2],x,-.08,z);
+/* rods the plates ride on */
+const rods=[[-2.92,-1.68],[2.92,-1.68],[-2.92,1.68],[2.92,1.68]].map(([x,z])=>add(cyl(.055,1,20),MT.steel,scene,x,0,z));
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(60,60),new THREE.ShadowMaterial({color:'#00201a',opacity:.42}));floor.rotation.x=-PI/2;floor.receiveShadow=true;scene.add(floor);
+/* cable between the phone half and the server half */
+const plug=new THREE.Group();scene.add(plug);act(add(slab(.44,.3,.22,.07,.03),MT.rub,plug,0,-.11,0),'net');add(new THREE.BoxGeometry(.2,.09,.16),MT.gold,plug,.3,0,0);const sock=add(slab(.12,.42,.24,.05,.02),MT.rub,P[0],-PW/2+.01,.06,.55),led=add(new THREE.SphereGeometry(.045,16,12),new THREE.MeshBasicMaterial({color:'#7dffbe'}),P[0],-PW/2-.03,.2,.98);
+const wire=act(add(new THREE.BufferGeometry(),MT.cable,scene),'net');
+/* ---------- coins ---------- */
+const faceT=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');x.fillStyle='#808080';x.fillRect(0,0,256,256);x.strokeStyle='#fff';x.lineWidth=9;x.beginPath();x.arc(128,128,104,0,7);x.stroke();x.fillStyle='#fff';x.font='700 138px Arial,sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText('\u20b9',128,136);return new THREE.CanvasTexture(c)})();
+const CR=.245,CH=.075,coinG=(()=>{const pts=[[0,-CH/2],[CR-.018,-CH/2],[CR,-CH/2+.018],[CR,CH/2-.018],[CR-.018,CH/2],[0,CH/2]].map(p=>new THREE.Vector2(...p)),g=new THREE.LatheGeometry(pts,56),p=g.attributes.position,u=g.attributes.uv;g.computeVertexNormals();for(let i=0;i<p.count;i++)u.setXY(i,p.getX(i)/CR*.5+.5,-p.getZ(i)/CR*.5+.5);return g})();
+const cm=(c,r)=>new THREE.MeshPhysicalMaterial({color:c,metalness:1,roughness:r,bumpMap:faceT,bumpScale:1.6,flatShading:false}),CM=[cm('#ffcf6b',.26),cm('#eef4f4',.2)];
+const coin=add(coinG,CM[0],scene),twin=add(coinG,CM[0],scene);coin.visible=twin.visible=false;
+const rows=[];let used=0;function store(pv){const[x,z]=slot(used++%(NX*NZ)),m=add(coinG,CM[pv?1:0],P[2],x,HT[2]+.05,z);rows.push(m);if(rows.length>NX*NZ)P[2].remove(rows.shift());return m}
+[0,0,1,0,0,0,1,0,0,1,0,0,0].forEach(store);
+/* ---------- phone screens ---------- */
+const SH=[['Groceries',2400],['Electricity',1850],['Dinner out',1320],['Internet',999]],PR=[['Birthday surprise',3200],['Gift wrap',180],['Haircut',450]];let ns=0,np=0;
+const list=[[{n:'Rent',a:12000,s:1,w:'You'},{n:'Cooking gas',a:905,s:1,w:'Partner'},{n:'Running shoes',a:3499,s:0,w:'Only you'}],[{n:'Rent',a:12000,s:1,w:'Partner'},{n:'Cooking gas',a:905,s:1,w:'You'}]],tot=[12905,12905],shownT=[12905,12905],glow=[0,0];
+function paint(i){const{c,x,t}=scr[i],w=c.width,h=c.height,f=(s,b,z)=>x.font=`${b} ${z}px "Instrument Sans",Arial,sans-serif`;x.clearRect(0,0,w,h);x.fillStyle='#fbf7ea';x.beginPath();x.roundRect(0,0,w,h,58);x.fill();x.save();x.clip();
+ x.fillStyle='#168a73';x.fillRect(0,0,w,262);x.fillStyle='#fff9e8';f(0,600,34);x.fillText(i?'Partner\u2019s phone':'Your phone',44,68);x.globalAlpha=.85;f(0,500,29);x.fillText('Our home this month',44,138);x.globalAlpha=1;f(0,700,76);x.fillText(inr(Math.round(shownT[i])),42,216);
+ let y=262;for(const r of list[i].slice(0,5)){const k=ss(r.k??1);x.globalAlpha=k;const hh=106*k;if(r.k!=null&&glow[i]>.01){x.fillStyle=`rgba(255,200,58,${glow[i]*.5*(r.new?1:0)})`;x.fillRect(0,y,w,hh)}x.fillStyle='#17202c';f(0,600,34);x.fillText(r.n,44,y+hh-58);x.textAlign='right';x.fillText(inr(r.a),w-44,y+hh-58);x.textAlign='left';x.fillStyle=r.s?'#66717d':'#8a5a00';f(0,500,26);x.fillText(r.s?'Shared by '+r.w.toLowerCase():r.w+' can see this',44,y+hh-20);x.fillStyle='#e3e7ea';x.fillRect(44,y+hh-2,w-88,2);y+=hh;x.globalAlpha=1}
+ x.restore();t.needsUpdate=true}
+function entry(i,e){list[i].forEach(r=>r.new=0);list[i].unshift({...e,k:calm?1:0,new:1});if(e.s)tot[i]+=e.a;glow[i]=1}
+/* ---------- layout of the stack ---------- */
+let band=300,mid=400,ex=0,exT=0,sel=-1,lay=[0,0,0];const top=i=>P[i].position.y+HT[i];
+function stack(dt){ex=dampf(ex,exT,calm?60:3.6,dt);let y=.16;for(let i=2;i>=0;i--){if(i<2)y+=.035+ex*1.62;P[i].position.y=y;y+=HT[i]}
+ const b=top(2)-.1,t=P[0].position.y+.1;rods.forEach(r=>{r.scale.y=t-b;r.position.y=(t+b)/2});key.target.position.y=y*.4}
+/* ---------- camera ---------- */
+const CAMS={shut:{y:.8,d:14.2,a:-.5,e:.62},open:{y:2.45,d:19,a:-.5,e:.40}};let cs={x:0,y:.8,z:0,d:19,a:-1.0,e:.4},ct=CAMS.shut,oa=0,oe=0,W,H,tall,Q=1;
+function look(dt){const k=calm?60:2.4,c=ct;for(const q of['x','y','z'])cs[q]=dampf(cs[q],c[q]||0,k,dt);const asp=W/H,fit=tall?max(1,(c.w||1)*1.12/asp):max(1.27,2.14/asp);cs.d=dampf(cs.d,tall?max(c.d*fit*1.02,(c==CAMS.shut?5.2:6.3)*H/(band*.4617)):c.d*fit,k,dt);cs.a=dampf(cs.a,c.a+oa+(calm?0:S(now*.3)*.03),k*1.6,dt);cs.e=dampf(cs.e,cl(c.e+oe,.06,1.35),k*1.6,dt);
+ cam.position.set(cs.x+S(cs.a)*C(cs.e)*cs.d,cs.y+S(cs.e)*cs.d,cs.z+C(cs.a)*C(cs.e)*cs.d);cam.lookAt(cs.x,cs.y,cs.z);cam.setViewOffset(W,H,tall?0:-W*.222,tall?H/2-mid:H*.03,W,H)}
+function size(){const q=$('hero').getBoundingClientRect(),f=$('fm').getBoundingClientRect().bottom-q.top+14,b=$('toy').getBoundingClientRect().top-q.top-6;W=q.width;H=q.height;band=max(120,b-f);mid=(f+b)/2;tall=W<H;gl.setPixelRatio(min(devicePixelRatio||1,1.75)*Q);gl.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix()}
+/* ---------- words ---------- */
+let sw;function say(t){clearTimeout(sw);if(calm||$('cap').textContent==t){$('cap').textContent=t;return}$('cap').classList.add('sw');sw=setTimeout(()=>{$('cap').textContent=t;$('cap').classList.remove('sw')},220)}
+/* ---------- the journey ---------- */
+let run=null,pv=true,off=false,done=false,now=0,hold=false;const pos=V(0,0,0),e2=t=>t*t,bounce=t=>t<.72?e2(t/.72):1-S((t-.72)/.28*PI)*.05*(1-t)*3;
+const at=(o,x,y,z)=>o.position.set(x,y,z);
+/* one beat: seconds, camera, words, layer, update(k), start */
+const B=(s,o)=>({s:calm?min(s,.7):s,...o});
+function start(){if(run)return;oa=oe=0;hold=false;const src=pv?PR[np++%PR.length]:SH[ns++%SH.length],priv=pv,e={n:src[0],a:src[1],s:pv?0:1,w:pv?'Only you':'You'},M=CM[pv?1:0],pz=-.1,sl=slot(used%(NX*NZ)),amt=inr(e.a),h=CH/2,sur=/surprise|gift/i.test(e.n);coin.material=twin.material=M;coin.rotation.set(0,0,0);coin.scale.setScalar(.001);let kept;
+ const L=[
+ B(.2,{on(){keyV=1;tick(0);entry(0,e);ct={...CAMS.open,d:16,y:2.9,e:.78,x:-.1,w:1}}}),
+ B(1.15,{say:`${e.n}, ${amt}. ${priv?'Only for you.':'For you both.'}`,on(){coin.visible=true},u:k=>{const q=ss((k-.3)/.7);coin.scale.setScalar(max(.001,ss(k*2.6)));at(coin,LX,top(0)+.09+h+S(ss(k*1.4)*PI)*.6*(1-q),mix(pz,FZ,q));coin.rotation.x=(1-ss(k*1.5))*-2.4}}),
+ {gate:1},
+ B(.8,{on(){ct={...CAMS.open,d:15.4,y:2.2,e:.44,x:-.05,a:-.26,w:.98}},u:k=>{coin.rotation.x=0;at(coin,LX,mix(top(0)+.09+h,top(2)+h,bounce(k)),FZ);coin.rotation.y+=.06},end(){tick(1)}}),
+ B(.55,{u:k=>{const q=ss(k);at(coin,mix(LX,sl[0],q),top(2)+h+S(k*PI)*.12,mix(FZ,sl[1],q));coin.rotation.y+=.07},end(){coin.visible=false;kept=store(priv);tick(3)}}),
+ B(.75,{say:priv?'You said private\u2026':'You said shared\u2026',on(){twin.visible=true;twin.scale.setScalar(1);twin.rotation.set(0,0,0)},u:k=>{const q=ss(k);at(twin,mix(sl[0],RX,q),top(2)+h+.05+S(q*PI)*.4,mix(sl[1],FZ,q));twin.rotation.y+=.05}})];
+ const both={...CAMS.open,d:16,y:2.8,e:.84,x:0,a:-.42,w:1};
+ if(!priv)L.push(B(1.05,{say:'Shared, so the gate opens.',u:k=>{if(k>.2&&gate.to<.5){gate.to=1;tick(4)}at(twin,RX,mix(top(2)+h+.05,P[1].position.y-.35,ss(k*1.2)),FZ);twin.rotation.y+=.05}}),
+  B(1.0,{on(){ct=both},u:k=>{at(twin,RX,mix(P[1].position.y-.35,top(0)+h+.3,ss(k)),FZ);twin.rotation.y+=.08},end(){tick(1)}}),
+  B(.55,{u:k=>{const q=ss(k);at(twin,RX,top(0)+h+.3-q*.24,mix(FZ,pz,q));twin.scale.setScalar(max(.001,1-ss((k-.55)/.45)))},end(){twin.visible=false;gate.to=.02;entry(1,{...e,w:'Partner'});chime()}}),
+  B(2.4,{say:'There it is, on both phones.'}));
+ else L.push(B(1.8,{say:'Private, so the gate stays shut.',u:k=>{const b=abs(S(cl(k*1.35)*PI*2))*(1-k*.5),c=P[1].position.y-.08;at(twin,RX,mix(top(2)+h+.05,c,b),FZ);if(k<.03)thud=0;if(b>.93&&!thud){thud=1;tick(5);gate.rg.material.emissive.set('#ff6a4a');flash=1}}}),
+  B(.45,{on(){ct=both},u:k=>{at(twin,RX,mix(top(2)+h+.05,top(2)-.1,ss(k)),FZ);twin.scale.setScalar(max(.001,1-ss(k)))},end(){twin.visible=false}}),
+  B(2.8,{say:sur?(tall?'Nothing on their phone!':'Nothing on their phone. The surprise is safe.'):'Nothing on their phone. It\u2019s only yours.'}));
+ L.push(B(.1,{on(){const first=!done;done=true;ct=CAMS.open;if(first&&auto&&priv){pv=false;say('Your turn. Share one this time.')}else say(priv?'Now try a shared one.':'Now try a private one.')}}));exT=1;run={L,i:-1,k:0};next();ui()}
+let auto=false,thud=0,flash=0,keyV=0,plugV=0;
+function next(){const r=run;if(r.i>=0)r.L[r.i].end?.();r.i++;r.k=0;const b=r.L[r.i];if(!b){run=null;ui();return}b.on?.();if(b.say)say(b.say);if(b.gate){if(!off){next();return}hold=true;say('No signal? It waits safely on your phone.');ui()}}
+function step(dt){if(!run)return;const b=run.L[run.i];if(b.gate){coin.rotation.x=0;coin.rotation.y+=dt*1.4;at(coin,LX,top(0)+.24+S(now*2.4)*.05,FZ);if(!off){hold=false;next();ui()}return}run.k+=dt/b.s;b.u?.(min(1,run.k));if(run.k>=1)next()}
+/* ---------- controls ---------- */
+function ui(){const r=!!run;$('add').disabled=r;$('add').textContent=tall?'Add':r?(hold?'Waiting':'Watch\u2026'):done?'Add another':'Add an expense';$('sh').disabled=$('pv').disabled=r;$('sh').setAttribute('aria-pressed',!pv);$('pv').setAttribute('aria-pressed',pv);$('seg').classList.toggle('pv',pv);$('net').setAttribute('aria-pressed',off);$('net').textContent=tall?(off?'Online':'Offline'):off?'Go online':'Go offline';$('net').classList.toggle('go',hold&&off)}
+let used1=false;const scope=v=>{used1=true;if(run||pv==v)return;pv=v;tick(0);ui()},net=()=>{used1=true;off=!off;tick(off?5:4);if(!run)say(off?'You\u2019re offline. Add one anyway.':'Back online.');ui()};
+$('sh').onclick=()=>scope(false);$('pv').onclick=()=>scope(true);$('add').onclick=()=>{used1=true;start()};$('net').onclick=net;
+const ray=new THREE.Raycaster(),mv=new THREE.Vector2(),hit=e=>{const q=$('gl').getBoundingClientRect();mv.set((e.clientX-q.left)/W*2-1,1-(e.clientY-q.top)/H*2);ray.setFromCamera(mv,cam);return ray.intersectObjects(hot,true)[0]?.object};const deed=o=>{while(o&&!o.userData.act)o=o.parent;return o?.userData.act};
+let dn=null;const cv=$('gl');cv.addEventListener('pointerdown',e=>{if(e.button)return;dn={x:e.clientX,y:e.clientY,a:oa,e:oe,m:0};cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(!dn){if(e.pointerType=='mouse'){const a=deed(hit(e));cv.classList.toggle('hot',!!a&&!run)}return}const dx=e.clientX-dn.x,dy=e.clientY-dn.y;dn.m=max(dn.m,hypot(dx,dy));if(dn.m>5){oa=dn.a-dx*.006;if(e.pointerType=='mouse')oe=cl(dn.e+dy*.004,-.4,.7)}});
+const upp=e=>{const d=dn;dn=null;if(!d||d.m>5||e.type!='pointerup')return;const a=deed(hit(e));if(a=='add'){used1=true;start()}else if(a=='scope')scope(!pv);else if(a=='net')net()};cv.addEventListener('pointerup',upp);cv.addEventListener('pointercancel',upp);
+const tick=()=>{},chime=()=>{};
+/* ---------- every frame ---------- */
+const cA=V(0,0,0),cB=V(0,0,0),pj=V(0,0,0);let lastW='';
+function frame(dt){now+=dt;stack(dt);step(dt);look(dt);
+ thumb.position.z=dampf(thumb.position.z,pv?-.9:-.34,12,dt);thumb.material.color.lerp(CM[pv?1:0].color,1-exp(-dt*10));keyV=max(0,keyV-dt*3.2);keyM.position.y=T0-.02-S(ss(keyV)*PI)*.1;
+ gate.v=dampf(gate.v,gate.to,calm?60:8,dt);gate.set(gate.v);flash=max(0,flash-dt*.7);if(!flash)gate.rg.material.emissive.set('#7dffbe');gate.rg.material.emissiveIntensity=max(gate.v*1.3,flash*2.4);
+ led.material.color.set(off?'#ff6a4a':'#7dffbe');plugV=dampf(plugV,off?1:0,calm?60:7,dt);
+ /* cable */
+ const px=-PW/2-.4-plugV*.75,py=P[0].position.y+.18-plugV*.25,pz=.55+plugV*.35;plug.position.set(px,py,pz);plug.rotation.z=plugV*.35;const ww=[px,py,P[1].position.y].map(v=>v.toFixed(3)).join();if(ww!=lastW){lastW=ww;const y2=P[1].position.y+.17,sg=max(.15,(py-y2)*.4);wire.geometry.dispose();wire.geometry=new THREE.TubeGeometry(new THREE.CatmullRomCurve3([V(px-.2,py,pz),V(px-.4,py-.05,pz+.05),V(px-.48-plugV*.2,mix(py,y2,.45)-sg*.2,pz+.12),V(-PW/2-.6,y2-.12*ex,.6),V(-PW/2-.3,y2,.55),V(-PW/2+.02,y2,.55)]),46,.06,12)}
+ for(const i of[0,1]){let dirty=glow[i]>0||abs(shownT[i]-tot[i])>.5;for(const r of list[i])if(r.k!=null&&r.k<1){r.k=min(1,r.k+dt*2.2);dirty=true}if(dirty){glow[i]=max(0,glow[i]-dt*.45);shownT[i]=abs(tot[i]-shownT[i])<1?tot[i]:dampf(shownT[i],tot[i],5,dt);paint(i)}}
+ if(!window.__skip)gl.render(scene,cam);}
+size();addEventListener('resize',size);stack(9);paint(0);paint(1);document.fonts?.ready.then(()=>{paint(0);paint(1);size()});ui();
+let seen=true;new IntersectionObserver(e=>seen=e[0].isIntersecting).observe($('hero'));
+if(window.__test)window.__m={frame,start,get s(){return{run:!!run,i:run?.i,pv,off,hold,tot}}};
+else{let l=0,sl=0,n=0,t0=0;requestAnimationFrame(function go(t){const d=(t-l)/1000;l=t;if(seen){t0+=min(d,.1);if(!used1&&!auto&&t0>1.8){auto=true;start()}if(d<.2&&n++>40){sl=mix(sl,d,.05);if(sl>.026&&Q>.55){Q*=.84;size();sl=.012;n=0}}frame(cl(d,.001,.04))}requestAnimationFrame(go)})}
+}
+/* early access signup, stored by src/worker.js */
+let busy=false;const note=t=>{$('msg').className='on';$('msg').textContent=t};
+$('fm').onsubmit=async e=>{e.preventDefault();if(busy)return;const em=$('em'),v=em.value.trim();if(!v||!em.checkValidity()){note('Please enter a full email address.');em.focus();return}
+ busy=true;const b=$('fm').querySelector('button');b.disabled=true;note('Saving\u2026');
+ try{const r=await fetch('/api/signup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:v})});if(r.status==429)note('Too many tries. Please wait a minute.');else if(!r.ok)throw 0;else{note('You\u2019re on the list. We\u2019ll email you once, when it opens.');em.value=''}}catch{note('That didn\u2019t save. Please try again.')}
+ busy=false;b.disabled=false};
+}
+</script>
+</body></html>
