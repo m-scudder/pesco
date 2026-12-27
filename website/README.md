@@ -14,7 +14,7 @@ Homepage for PESCO: receipts to share or hide, what each partner sees, and an em
 | `migrations/` | The signups table |
 | `wrangler.jsonc` | Cloudflare settings |
 
-There is no build step.
+There is no build step. `package.json` is empty on purpose: without it, Cloudflare installs the app's packages from the folder above, and a problem there stops the site from deploying.
 
 ## Work on it
 
