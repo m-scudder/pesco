@@ -2,13 +2,13 @@
 
 Live at [pesco.whomayank.com](https://pesco.whomayank.com).
 
-One-screen landing page for PESCO, with a 3D machine that shows what each partner sees and an email box for early access.
+Homepage for PESCO: receipts to share or hide, what each partner sees, and an email box for early access.
 
 | Path | What it is |
 |---|---|
-| `public/index.html` | The page: markup, styles and the 3D machine |
-| `public/three.min.js` | three.js 0.158.0 |
-| `public/machine.webp` | Still picture for browsers without 3D |
+| `public/index.html` | The page: markup, styles and the receipts |
+| `public/three.min.js` | three.js 0.158.0. Only the previous homepage used it |
+| `public/machine.webp` | Picture from the previous homepage |
 | `public/_headers` | Response headers. Search engines are blocked for now |
 | `src/worker.js` | Saves early access emails |
 | `migrations/` | The signups table |
