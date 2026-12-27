@@ -41,6 +41,9 @@ form{display:flex;gap:8px;margin-top:24px;max-width:460px}
 form input{flex:1;min-width:0;height:54px;border-radius:12px;border:1.5px solid #fff9e8a6;background:var(--deep);color:var(--cream);padding:0 16px}form input::placeholder{color:#c3d6cd}
 form button{height:54px;border-radius:12px;background:var(--gold);color:var(--ink);padding:0 20px;font-weight:700;white-space:nowrap}form button:hover{background:#ffd566}
 .msg{font-size:15px;margin-top:10px;min-height:1.5em;opacity:.88}
+/* both halves share the same rows, so what you see always lines up with what they see */
+@supports (grid-template-rows:subgrid){.pair{grid-template-rows:auto auto auto auto}.pair>*{grid-row:span 4;display:grid;grid-template-rows:subgrid;row-gap:0;align-content:start}}
+@media (min-width:821px){.pair h2 span,.pair .h span{display:block}}.pair .act{justify-self:start}
 /* receipts */
 .tray{margin-top:auto;padding-top:24px}
 .sum{display:flex;align-items:baseline;justify-content:space-between;gap:16px;font-weight:650}.sum b{font-size:clamp(28px,3vw,46px);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
@@ -62,7 +65,7 @@ form button{height:54px;border-radius:12px;background:var(--gold);color:var(--in
 .them .done{margin-top:24px;min-height:52px;font-weight:650;font-size:19px;display:flex;align-items:center}
 
 .phone{width:min(372px,100%);border-radius:44px;background:#0b1512;padding:11px;margin-top:48px}
-.scr{border-radius:34px;background:#f7f8fa;color:#17202c;padding:26px 20px 24px;font:500 15px/1.4 "Plus Jakarta Sans",sans-serif;min-height:520px;display:flex;flex-direction:column;gap:14px}
+.scr{border-radius:34px;background:#f7f8fa;color:#17202c;padding:26px 20px 24px;font:500 15px/1.4 "Plus Jakarta Sans",sans-serif;min-height:460px;display:flex;flex-direction:column;gap:14px}
 .scr h3{font-size:20px;letter-spacing:-.02em}.scr .bx{background:#fff;border:1px solid #e3e7ea;border-radius:16px;padding:16px}.scr .big{font-size:33px;font-weight:700;letter-spacing:-.04em;line-height:1.1;font-variant-numeric:tabular-nums}.scr small{color:#5a6570;font-size:13px}
 .split{display:flex;height:14px;gap:3px;margin:14px 0 10px}.split i{border-radius:4px;background:#168a73;flex:62}.split i+i{background:#ffc83a;flex:38}
 .r{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}.cat{display:grid;gap:13px}.cat .m{height:7px;border-radius:4px;background:#eef1f3;margin-top:5px}.cat .m i{display:block;height:100%;border-radius:4px;background:#168a73}
@@ -74,7 +77,7 @@ form button{height:54px;border-radius:12px;background:var(--gold);color:var(--in
 footer{background:var(--cream);padding:0 var(--pad) 40px;font-size:16px;position:relative;z-index:7}
 @media (min-width:821px) and (max-height:800px){.pile{min-height:166px;margin-top:10px}.rc{min-height:158px;padding:12px 12px 16px}.hero>*{padding-bottom:20px}.tray{padding-top:12px}.hero form{margin-top:16px}}
 @media (max-width:820px){
- .half{grid-template-columns:minmax(0,1fr)}.whose{display:none}.hero{min-height:0}.hero .you .logo{display:flex}
+ .half{grid-template-columns:minmax(0,1fr)}.pair,.pair>*{display:block}.whose{display:none}.hero{min-height:0}.hero .you .logo{display:flex}
  .half>*{padding:60px 20px}.hero>*{padding-top:28px;padding-bottom:32px}.hero .them{padding-top:32px}
  h1,.hero .h{font-size:clamp(40px,11.6vw,72px)}
  .half>.them::before{content:"What your partner sees";display:block;font-size:16px;font-weight:650;margin-bottom:18px}
@@ -103,21 +106,21 @@ footer{background:var(--cream);padding:0 var(--pad) 40px;font-size:16px;position
  </div>
 </section>
 
-<section class="half">
- <div class="you"><h2>Read out six characters</h2><p class="lead">You start the household and get a code. It works once, for one person, and expires after 24 hours.</p><div class="code" aria-label="Example code K7M2Q9"><i>K</i><i>7</i><i>M</i><i>2</i><i>Q</i><i>9</i></div><button class="act" id="rd">Read it out</button></div>
- <div class="them"><p class="h">Type them in</p><p class="lead">No forms first and no waiting for an invite email. Once the code matches, the household is shared.</p><div class="code" id="tc" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="done" id="dn" role="status">Waiting for the code</p></div>
+<section class="half pair">
+ <div class="you"><h2><span>Read out</span> <span>six characters</span></h2><p class="lead">You start the household and get a code. It works once, for one person, and expires after 24 hours.</p><div class="code" aria-label="Example code K7M2Q9"><i>K</i><i>7</i><i>M</i><i>2</i><i>Q</i><i>9</i></div><button class="act" id="rd">Read it out</button></div>
+ <div class="them"><p class="h"><span>Type</span> <span>them in</span></p><p class="lead">No forms first and no waiting for an invite email. Once the code matches, the household is shared.</p><div class="code" id="tc" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="done" id="dn" role="status">Waiting for the code</p></div>
 </section>
 
-<section class="half">
- <div class="you"><h2>Your month includes the gift</h2><p class="lead">Personal spending has its own total and its own budget. Those records stay on your phone.</p>
-  <div class="phone"><div class="scr"><h3>Personal</h3><div class="bx"><small>Spent in December</small><div class="big">₹9,140</div><small>₹2,860 left of ₹12,000</small></div><div class="bx cat"><div><div class="r"><span>Shopping</span><span>₹4,300</span></div><div class="m"><i style="width:47%"></i></div></div><div><div class="r"><span>Entertainment</span><span>₹2,940</span></div><div class="m"><i style="width:32%"></i></div></div><div><div class="r"><span>Transport</span><span>₹1,900</span></div><div class="m"><i style="width:21%"></i></div></div></div><small style="margin-top:auto">Only on this phone</small></div></div></div>
- <div class="them"><p class="h">Theirs shows the home</p><p class="lead">Shared spending adds up for both of you, with who paid what, by category and by month.</p>
+<section class="half pair">
+ <div class="you"><h2><span>Your month</span> <span>includes the gift</span></h2><p class="lead">Personal spending has its own total and its own budget. Those records stay on your phone.</p>
+  <div class="phone"><div class="scr"><h3>Personal</h3><div class="bx"><small>Spent in December</small><div class="big">₹9,140</div><div class="split"><i style="flex:76"></i><i style="flex:24;background:#e3e7ea"></i></div><div class="r"><small>₹2,860 left</small><small>Budget ₹12,000</small></div></div><div class="bx cat"><div><div class="r"><span>Shopping</span><span>₹4,300</span></div><div class="m"><i style="width:47%"></i></div></div><div><div class="r"><span>Entertainment</span><span>₹2,940</span></div><div class="m"><i style="width:32%"></i></div></div><div><div class="r"><span>Transport</span><span>₹1,900</span></div><div class="m"><i style="width:21%"></i></div></div></div><small style="margin-top:auto">Only on this phone</small></div></div></div>
+ <div class="them"><p class="h"><span>Theirs</span> <span>shows the home</span></p><p class="lead">Shared spending adds up for both of you, with who paid what, by category and by month.</p>
   <div class="phone"><div class="scr"><h3>Household</h3><div class="bx"><small>Spent in December</small><div class="big">₹58,400</div><div class="split"><i></i><i></i></div><div class="r"><small>You ₹36,200</small><small>Partner ₹22,200</small></div></div><div class="bx cat"><div><div class="r"><span>Bills</span><span>₹38,000</span></div><div class="m"><i style="width:65%"></i></div></div><div><div class="r"><span>Groceries</span><span>₹14,600</span></div><div class="m"><i style="width:25%"></i></div></div><div><div class="r"><span>Food and drinks</span><span>₹5,800</span></div><div class="m"><i style="width:10%"></i></div></div></div><small style="margin-top:auto">Shared by two people</small></div></div></div>
 </section>
 
-<section class="half">
- <div class="you"><h2>Add it on the train</h2><p class="lead">No signal is fine. The expense waits on your phone.</p><div class="offl"><button role="switch" aria-checked="false" id="net" aria-label="Go online"></button><span id="nl">You’re in a tunnel</span></div><div class="slip w" id="y3"><span>Train snacks</span><span>₹240</span></div></div>
- <div class="them"><p class="h">It arrives when you do</p><p class="lead">Back online, shared expenses catch up on both phones.</p><div class="offl" style="visibility:hidden"><button tabindex="-1"></button></div><div class="slip w" id="t3" role="status"><span>Nothing new</span></div></div>
+<section class="half pair">
+ <div class="you"><h2><span>Add it</span> <span>on the train</span></h2><p class="lead">No signal is fine. The expense waits on your phone.</p><div class="offl"><button role="switch" aria-checked="false" id="net" aria-label="Go online"></button><span id="nl">You’re in a tunnel</span></div><div class="slip w" id="y3"><span>Train snacks</span><span>₹240</span></div></div>
+ <div class="them"><p class="h"><span>It arrives</span> <span>when you do</span></p><p class="lead">Back online, shared expenses catch up on both phones.</p><div class="offl" style="visibility:hidden"><button tabindex="-1"></button></div><div class="slip w" id="t3" role="status"><span>Nothing new</span></div></div>
 </section>
 <section class="end"><h2>Two people. <span style="white-space:nowrap">One rent.</span> Some secrets.</h2><form novalidate><label class="sr" for="e2">Email</label><input id="e2" type="email" name="email" autocomplete="email" placeholder="Your email" required><button>Get early access</button></form><p class="msg" role="status">Coming soon to iPhone and Android.</p></section>
 </main>
